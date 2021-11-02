@@ -1,4 +1,4 @@
 * Fix UltiSnips semantics
-  * `placeholder` -> `tabstop`
+  * ~~`placeholder` -> `tabstop`~~
 * Cleaner Python
 * Testing
