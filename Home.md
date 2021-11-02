@@ -1,1 +1,1 @@
-Welcome to the vim-snippets wiki!
+Welcome to the our vim-snippets wiki!
